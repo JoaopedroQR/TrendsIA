@@ -84,12 +84,24 @@ def preparar_solicitacao(mensagem_estudante, dados_estudante):
         após a divulgação da nota.
         Art. 13. O pedido deve indicar a questão contestada e a justificativa.
         Art. 14. A revisão é feita pelo professor da disciplina, que emite parecer.
-
-    [INSTRUÇÕES]:
-
     
     [FORMATO ESPERADO DA RESPOSTA]:
+        Máximo 30 linhas.
+
+        1. Histórico do aluno e dados relevantes:
+            - Solicitações abertas anteriormente;
+            - Média geral do ano;
+            - Numero de atividades que deixou de entregar; 
+            - Auxilios fornecidos ao aluno;
+            - Bolsa de estudos(se possuir).
     
+        2. Análise do regulamento:
+            - Diga o que as leis da instituição falam sobre a problemática;
+            - Indique se existe algo que possa solucionar o problema rapidamente;
+        
+        3. Sintese e sugestão:
+            - Partindo de sua análise, diga o que considera relevante para a tomada de decisão.
+        
 
     Transcrição:
         Mensagem do estudante:
