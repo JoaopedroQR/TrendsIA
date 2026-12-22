@@ -79,6 +79,9 @@ def preparar_solicitacao(mensagem_estudante, dados_estudante):
     [TAREFA]:
         Apoiar decisões sobre revisão de nota, concessão de benefício financeiro ou aplicação de medidas acadêmicas.
 
+    [ORIENTAÇÃO SOBRE INCERTEZA]
+        - Caso não possua todas as informações necessárias, coloque um parênteses dizendo (falta de dados) onde você achar dados faltantes e sugira quais dados precisamos fornecer para que futuramente todos os dados sejam preenchidos corretamente. 
+
     [REGULAMENTO]:
         Art. 12. O pedido de revisão de nota deve ser feito em até 5 dias úteis
         após a divulgação da nota.
