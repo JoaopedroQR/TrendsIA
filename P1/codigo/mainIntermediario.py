@@ -6,6 +6,7 @@ from google.genai import types
 from dotenv import load_dotenv
 
 CONFIG_PATH = Path(__file__).parent / "config.json"
+TESTS_PATH = Path(__file__).parent / "casos_teste.json"
 
 def carregar_parametros():
     try:
