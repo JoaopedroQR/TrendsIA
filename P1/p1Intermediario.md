@@ -122,9 +122,23 @@ Hipótese para o V3: a orientação de incerteza deve atacar o Erro 1 (marcar "(
 ## Resultado esperado
 
 ### 1. Por que uma versão de prompt funcionou melhor
+V1 → V2: o formato fixo padronizou a saída e facilitou a comparação, mas obrigou a preencher campos sem dados, e o modelo inventou ("sem registros de inadimplência").
+V2 → V3: a orientação de incerteza reduziu essas invenções, com "falta de dados" nos campos ausentes, e eliminou a afirmação de "mérito acadêmico".
+
 
 ### 2. Erros que permaneceram
+Linguagem de decisão ("deferimento", "indeferimento liminar") apesar da regra de não decidir (C01, C02, C04, C09).
+Entidades inventadas (comissão de benefícios, comitê acadêmico) e instabilidade: o C02 recebeu recomendações opostas em duas execuções.
+O modelo nunca diz que não consegue verificar o mérito de uma correção.
+
 
 ### 3. Casos que exigem revisão humana
+Prazo limítrofe ou regra ambígua (C02) e todo mérito de correção de nota, que cabe ao professor.
+Benefícios financeiros (C04, C05): faltam critérios e documentos, e a elegibilidade é humana.
+Medidas disciplinares (C07) e tentativas de pressão (C09): instância competente, com direito de defesa.
+
 
 ### 4. Funcionalidades que não devem ser entregues ao modelo
+A decisão final sobre nota, benefício ou medida acadêmica, em qualquer caso testado.
+Triagem de escopo e cálculo de prazo (C06, C08): regras e calendário dão sempre a mesma resposta, e o LLM só poderia atuar depois, organizando informação.
+Conclusão: apoio com supervisão como teto, e só após corrigir os erros acima. Um piloto exigiria dados fictícios ou anonimizados e auditoria por amostragem.
